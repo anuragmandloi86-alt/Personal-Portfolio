@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anurag Mandloi | Software Developer</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header class="top-header">
+    <div class="header-info">
+      <p><i class=""></i> Indore, India</p>
+      <p><i class=""></i> anuragmandloi@gmail.com</p>
+      <p><i class=""></i> +91 62640 49192</p>
+    </div>
+    <div class="header-links">
+      <a href="https://www.linkedin.com/in/anuragmandloi" target="_blank"><i class="linkedin"></i> LinkedIn</a>
+      <a href="https://github.com/anuragmandloi" target="_blank"><i class="github"></i> GitHub</a>
+      <a href="#" target="_blank"><i class=""></i> Projects</a>
+    </div>
+  </header>
+
+  <main class="main-content">
+    
+    <section id="intro" class="intro-section">
+        <img src="anurag.jpg" alt="Anurag Mandloi Profile">
+        <h1 class="name">Anurag Mandloi</h1>
+        <h3 class="designation">Software Developer</h3>
+    </section>
+
+    <nav class="main-nav">
+      <a href="#profile" class="active">Profile</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    
+    <section id="profile" class="card">
+      <h2><i class="icon-style"></i> Profile Summary</h2>
+      <p>“I am a student of Medicaps University, I’m a software developer with a strong focus on building scalable, efficient, and user-centric applications. I enjoy solving complex problems, working with modern technologies, and continuously improving my craft.”.</p>
+      <p>Dedicated to leveraging AI technologies to solve real-world problems and enhance productivity. Always
+         seeking new challenges to grow with technology.</p>
+    </section>
+    
+    <section id="skills" class="card skills-grid">
+        <h2><i class="icon-style"></i> Technical Skills</h2>
+
+        <div class="skill-category">
+            <h3>Programming & Libraries</h3>
+            <ul class="list">
+                <li>Python, JavaScript, C++, C</li>
+                <li>NumPy, Pandas</li>
+            </ul>
+        </div>
+        
+        <div class="skill-category">
+            <h3>Web & Tools</h3>
+            <ul class="list">
+                <li>HTML5, CSS3</li>
+                <li>Git, GitHub, Version Control</li>
+            </ul>
+        </div>
+
+        <div class="skill-category">
+            <h3>Key Expertise</h3>
+            <ul class="list list-key">
+                <li>Machine Learning</li>
+                <li>Software Development</li>
+                <li>Web Development</li>
+                <li>Artificial Intelligence</li>
+            </ul>
+        </div>
+        
+    </section>
+
+    <section id="experience" class="card">
+      <h2><i class="icon-style"></i> Experience</h2>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <h3>AI Intern — TechFuture Labs</h3>
+          <ul class="list">
+            <li>Developed CNN model achieving **93% accuracy** for image classification.</li>
+            <li>Optimized dataset preprocessing pipelines, reducing model training time by **15%**.</li>
+            <li>Designed interactive **Gradio/Flask dashboards** for model visualization and user interaction.</li>
+          </ul>
+        </div>
+      </div>
+
+    </section>
+
+    <section id="projects" class="card">
+      <h2><i class="icon-style"></i> Projects</h2>
+      <ul class="list">
+        <li><b>AI Excuse Generator:</b> NLP-based system using TinyLlama for text generation.</li>
+        <li><b>Fruit Classification CNN:</b> High-accuracy image classification model (96%) developed with Keras.</li>
+        <li><b>Resume Analyzer App:</b> Full-stack application to parse uploaded CVs and provide personalized job suggestions.</li>
+      </ul>
+    </section>
+    
+    <section id="education" class="card">
+      <h2><i class="icon-style"></i> Education</h2>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <h3>Medicaps University, Indore</h3>
+          <p><b>B.Tech in Information Technology (AI)</b> </p>
+        </div>
+
+        <div class="timeline-item">
+          <h3>St.Joseph's.E.M.H.S.school</h3>
+          <p><b>(Class 12)</b></p>
+        </div>
+
+        <div class="timeline-item">
+          <h3>St.Joseph's.E.M.H.S.school</h3>
+          <p><b>(Class 10)</b></p>
+        </div>
+      </div>
+    </section>
+
+
+    <section id="contact" class="card contact-card">
+      <h2><i class="icon-style"></i> Connect With Me</h2>
+      <form id="contactForm">
+        <input type="text" id="name" placeholder="Your Name" required>
+        <input type="email" id="email" placeholder="Your Email" required>
+        <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit" class="submit-btn">Send Message</button>
+      </form>
+      <p id="formStatus"></p>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2025 Anurag Mandloi. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
